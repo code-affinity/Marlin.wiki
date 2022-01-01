@@ -10,7 +10,7 @@
 # How I came up with the Marlin configuration
 We have a Creality Ender 5 Pro with a BTT SKR 1.4 Turbo board.
 
-In the MarlinFirmware/MarlinConfigurations repo, there was an example configuration for BTT SKR 1.4 Turbo in ``config/examples/Creality/Ender-5,`` but the ``config/examples/Creality/Ender-5 Pro`` did not have a configuration for BTT SKR 1.4 Turbo.  It had one for the SKR E3 Turbo, which is a similar board.
+In the MarlinFirmware/MarlinConfigurations repo, there was an example configuration for BTT SKR 1.4 Turbo in ``config/examples/Creality/Ender-5,`` but the ``config/examples/Creality/Ender-5 Pro`` directory did not have a configuration for BTT SKR 1.4 Turbo.  It had one for the SKR E3 Turbo, which is a similar board.
 
 I was not sure which options in the configuration file were related to the board, and which were related to the printer.  I compared the two configurations.  When there were differences, I used my best judgment on a case-by-case basis.
 
