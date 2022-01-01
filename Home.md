@@ -12,20 +12,26 @@ We have a Creality Ender 5 Pro with a BTT SKR 1.4 Turbo board.
 
 In the MarlinFirmware/MarlinConfigurations repo, there was an example configuration for BTT SKR 1.4 Turbo in ``config/examples/Creality/Ender-5,`` but the ``config/examples/Creality/Ender-5 Pro`` directory did not have a configuration for BTT SKR 1.4 Turbo.  It had one for the SKR E3 Turbo, which is a similar board.
 
-I was not sure which options in the configuration file were related to the board, and which were related to the printer.  I compared the two configurations.  When there were differences, I used my best judgment on a case-by-case basis.
+My configuration is basically a merge of those two configurations.  I was not sure which options in the configuration file were related to the board, and which were related to the printer.  I compared the two configurations.  When there were differences, I used my best judgment on a case-by-case basis.  Things didn't work, and I spent about a month figuring out the problems one by one.
 
 # TFT Firmware
 
-When running a job from the touchscreen menu, the _touchscreen_ firmware that is doing a lot of the work, not just the SKR board firmware.  In particular, menus for the Z probe wizards might need to be enabled on there?  I don't know.
+When running a job from the touchscreen menu, the _touchscreen_ firmware is doing a lot of the work, not just the motherboard firmware.  In particular, menus for the Z probe wizards might need to be enabled on there?  I don't know.
 
 So anyway, the touch screen firmware is also a year out of date. 
 
 I got the touch screen firmware from https://github.com/bigtreetech/BIGTREETECH-TouchScreenFirmware.git
 
-So that firmware is also a year out-of-date.  I think it might be worth upgrading.  There is no configuration involved; you just pick the right binary for your touchscreen.
+So that firmware is also a year out-of-date.  I think it might be worth upgrading.  There is no configuration/build involved; you just pick the right binary for your touchscreen.  
 
 What's currently on there is BIGTREE_TFT35_V3.0_B1.26.x.bin.
 
+Disappointingly, my notes for the TFT upgrade process basically end with "Nothing works".  I evidently got it working again without taking any notes.  That is very unlike me.
+
 The latest available is BIGTREE_TFT35_V3.0_B1.27.x.bin.  The release notes are at https://github.com/bigtreetech/BIGTREETECH-TouchScreenFirmware/releases/tag/Vx.x.27
 
-From that feature list, I would particularly like to have long filename support.  For most of my multi-part jobs, my print files all ended up having short filenames that looked the same; it was a major pain to figure out which one was which.
+From that feature list, these seem worth having:
+* Mesh bed leveling
+* BL Touch repeatability test
+* Long filename support.  For most of my multi-part jobs, my print files all ended up having short filenames that looked the same; it was a major pain to figure out which one was which.
+* Progress bar during print
